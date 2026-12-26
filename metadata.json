@@ -1,0 +1,6 @@
+{
+  "name": "لومي | ملابس عمل الحدائق",
+  "description": "متجر ملابس عمل الحدائق بالعربي بخط الرقعة: اسحب القطعة من العلاقة، أقلبها لمشاهدة التفاصيل، وأضفها إلى الحقيبة مع دفع مصري متنوع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
